@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="card">
+        <div class="hero">
+          <p class="eyebrow">Real-world form experience</p>
+          <h1>Join the team</h1>
+          <p class="subtitle">Complete the form below and we will review your application.</p>
+        </div>
+
+        <form id="signup-form" novalidate>
+          <div class="field-grid">
+            <label>
+              <span>Full name</span>
+              <input type="text" name="fullName" placeholder="Ada Lovelace" />
+              <small class="error" data-error-for="fullName"></small>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="ada@example.com" />
+              <small class="error" data-error-for="email"></small>
+            </label>
+
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="+1 555 0100" />
+              <small class="error" data-error-for="phone"></small>
+            </label>
+
+            <label>
+              <span>Role</span>
+              <select name="role">
+                <option value="">Select a role</option>
+                <option value="Designer">Designer</option>
+                <option value="Developer">Developer</option>
+                <option value="Product">Product Manager</option>
+              </select>
+              <small class="error" data-error-for="role"></small>
+            </label>
+
+            <label>
+              <span>Start date</span>
+              <input type="date" name="date" />
+              <small class="error" data-error-for="date"></small>
+            </label>
+
+            <label>
+              <span>Profile image</span>
+              <input type="file" name="avatar" accept="image/*" />
+              <small class="error" data-error-for="avatar"></small>
+            </label>
+          </div>
+
+          <label class="full-width">
+            <span>Short bio</span>
+            <textarea name="bio" rows="4" placeholder="Tell us about your experience..."></textarea>
+            <small class="error" data-error-for="bio"></small>
+          </label>
+
+          <button type="submit" class="submit-btn">
+            <span class="btn-label">Submit application</span>
+            <span class="spinner" hidden></span>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
